@@ -1,0 +1,956 @@
+
+/* =========================================
+   TREKSPHERE GEAR STORE
+   FOREST THEME DESIGN
+========================================= */
+
+#mainWebsite {
+    --gear-forest: #183b2a;
+    --gear-deep: #10271d;
+    --gear-olive: #78875a;
+    --gear-cream: #f5f3e9;
+    --gear-gold: #c4a66b;
+    --gear-text: #354338;
+}
+
+/* GENERAL */
+
+#mainWebsite .gear-navbar,
+#mainWebsite .gear-hero,
+#mainWebsite .gear-categories,
+#mainWebsite .gear-products,
+#mainWebsite .gear-cart-section,
+#mainWebsite .gear-footer {
+    box-sizing: border-box;
+}
+
+#mainWebsite {
+    background: var(--gear-cream);
+    color: var(--gear-text);
+    min-height: 100vh;
+}
+
+#mainWebsite button,
+#mainWebsite input,
+#mainWebsite select {
+    font-family: inherit;
+}
+
+/* NAVBAR */
+
+#mainWebsite .gear-navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 7%;
+    background: var(--gear-deep);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+#mainWebsite .gear-logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+#mainWebsite .gear-logo i {
+    color: var(--gear-gold);
+    margin-right: 7px;
+}
+
+#mainWebsite .gear-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+#mainWebsite .gear-nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#mainWebsite .gear-nav-links a:hover {
+    color: var(--gear-gold);
+}
+
+#mainWebsite .cart-icon {
+    color: white;
+    font-size: 21px;
+    text-decoration: none;
+    position: relative;
+}
+
+#mainWebsite #cartCount {
+    position: absolute;
+    top: -12px;
+    right: -13px;
+    background: var(--gear-gold);
+    color: var(--gear-deep);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+
+#mainWebsite .gear-hero {
+    min-height: 480px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+            rgba(10, 30, 20, 0.92),
+            rgba(10, 30, 20, 0.45)),
+        url("https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1800")
+        center/cover no-repeat;
+    color: white;
+}
+
+#mainWebsite .gear-hero-content {
+    max-width: 650px;
+}
+
+#mainWebsite .gear-tagline {
+    color: var(--gear-gold);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+#mainWebsite .gear-hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    margin: 20px 0;
+}
+
+#mainWebsite .gear-hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 540px;
+    color: #e4e8df;
+}
+
+#mainWebsite .gear-shop-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    padding: 15px 28px;
+    background: var(--gear-gold);
+    color: var(--gear-deep);
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#mainWebsite .gear-shop-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* SECTION HEADINGS */
+
+#mainWebsite .gear-section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#mainWebsite .gear-section-heading span {
+    color: var(--gear-olive);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#mainWebsite .gear-section-heading h2 {
+    color: var(--gear-forest);
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+#mainWebsite .gear-section-heading p {
+    color: #69746b;
+    font-size: 15px;
+}
+
+/* CATEGORIES */
+
+#mainWebsite .gear-categories {
+    padding: 75px 7%;
+}
+
+#mainWebsite .category-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+#mainWebsite .category-card {
+    background: white;
+    border: 1px solid #e4e7dd;
+    border-radius: 16px;
+    padding: 30px 15px;
+    cursor: pointer;
+    color: var(--gear-forest);
+    transition: 0.3s;
+}
+
+#mainWebsite .category-card i {
+    font-size: 35px;
+    color: var(--gear-olive);
+    margin-bottom: 15px;
+}
+
+#mainWebsite .category-card h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+#mainWebsite .category-card:hover,
+#mainWebsite .category-card.active {
+    background: var(--gear-forest);
+    color: white;
+    transform: translateY(-5px);
+}
+
+#mainWebsite .category-card:hover i,
+#mainWebsite .category-card.active i {
+    color: var(--gear-gold);
+}
+
+/* PRODUCTS */
+
+#mainWebsite .gear-products {
+    padding: 75px 7%;
+    background: #eeeee4;
+}
+
+#mainWebsite .gear-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+#mainWebsite #gearSearch,
+#mainWebsite #gearFilter {
+    padding: 14px 18px;
+    border: 1px solid #d4dacd;
+    border-radius: 10px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+}
+
+#mainWebsite #gearSearch {
+    width: min(400px, 100%);
+}
+
+#mainWebsite #gearFilter {
+    min-width: 190px;
+}
+
+#mainWebsite #gearSearch:focus,
+#mainWebsite #gearFilter:focus {
+    border-color: var(--gear-olive);
+}
+
+#mainWebsite .gear-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+#mainWebsite .product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+#mainWebsite .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+#mainWebsite .product-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    background: #e5e8df;
+}
+
+#mainWebsite .product-details {
+    padding: 20px;
+}
+
+#mainWebsite .product-category {
+    color: var(--gear-olive);
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#mainWebsite .product-details h3 {
+    color: var(--gear-forest);
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+#mainWebsite .product-description {
+    color: #758078;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+#mainWebsite .product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+#mainWebsite .product-price {
+    color: var(--gear-forest);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#mainWebsite .add-cart-btn {
+    background: var(--gear-forest);
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#mainWebsite .add-cart-btn:hover {
+    background: var(--gear-olive);
+}
+
+/* CART SECTION */
+
+#mainWebsite .gear-cart-section {
+    padding: 75px 7%;
+}
+
+#mainWebsite #cartItems {
+    max-width: 900px;
+    margin: auto;
+}
+
+#mainWebsite .empty-cart {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 15px;
+    color: #788078;
+}
+
+#mainWebsite .cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+#mainWebsite .cart-item h4 {
+    color: var(--gear-forest);
+    margin: 0 0 8px;
+}
+
+#mainWebsite .cart-item p {
+    margin: 0;
+    color: #788078;
+}
+
+#mainWebsite .cart-quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#mainWebsite .cart-quantity button,
+#mainWebsite .remove-cart-btn {
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+
+#mainWebsite .cart-quantity button {
+    background: #e9eddf;
+    color: var(--gear-forest);
+    font-weight: bold;
+}
+
+#mainWebsite .remove-cart-btn {
+    background: #f8e5e1;
+    color: #a43f32;
+}
+
+#mainWebsite .cart-summary {
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+}
+
+#mainWebsite .cart-summary h3 {
+    color: var(--gear-forest);
+    margin-top: 0;
+}
+
+#mainWebsite .cart-summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #e6e8e1;
+}
+
+#mainWebsite .cart-total {
+    font-size: 20px;
+    color: var(--gear-forest);
+    border: none;
+}
+
+#mainWebsite .checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--gear-forest);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+#mainWebsite .checkout-btn:hover {
+    background: var(--gear-olive);
+}
+
+/* FOOTER */
+
+#mainWebsite .gear-footer {
+    background: var(--gear-deep);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+#mainWebsite .gear-footer h2 {
+    color: var(--gear-gold);
+}
+
+#mainWebsite .gear-footer p {
+    color: #d0d8ce;
+}
+
+#mainWebsite .gear-footer a {
+    display: inline-block;
+    margin: 12px 0;
+    color: var(--gear-gold);
+    text-decoration: none;
+}
+
+#mainWebsite .gear-copyright {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    #mainWebsite .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #mainWebsite .gear-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #mainWebsite .gear-navbar {
+        flex-wrap: wrap;
+    }
+
+    #mainWebsite .gear-nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    #mainWebsite .gear-navbar {
+        padding: 15px 5%;
+    }
+
+    #mainWebsite .gear-nav-links {
+        width: 100%;
+        justify-content: center;
+        font-size: 12px;
+    }
+
+    #mainWebsite .gear-hero {
+        min-height: 400px;
+        padding: 55px 7%;
+    }
+
+    #mainWebsite .gear-hero h1 {
+        font-size: 38px;
+    }
+
+    #mainWebsite .gear-section-heading h2 {
+        font-size: 27px;
+    }
+
+    #mainWebsite .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #mainWebsite .gear-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #mainWebsite .gear-controls {
+        flex-direction: column;
+    }
+
+    #mainWebsite #gearSearch,
+    #mainWebsite #gearFilter {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+/* =================================
+   ORDER HISTORY
+================================= */
+
+#mainWebsite .gear-history-section {
+    padding: 70px 8%;
+    background: #f5f3e9;
+}
+
+#mainWebsite .history-card {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+#mainWebsite .history-card h3 {
+    color: #183b2a;
+    margin-bottom: 12px;
+}
+
+#mainWebsite .history-card p {
+    color: #354338;
+    margin: 8px 0;
+}
+
+#mainWebsite .history-status {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    background: #e9eddf;
+    color: #183b2a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#mainWebsite .empty-history {
+    text-align: center;
+    padding: 30px;
+    color: #78875a;
+}
+/* ORDER HISTORY */
+
+#mainWebsite .gear-history-section {
+    padding: 70px 8%;
+    background: #f5f3e9;
+}
+
+#mainWebsite .history-card {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+#mainWebsite .history-card h3,
+#mainWebsite .history-card h4 {
+    color: #183b2a;
+    margin-bottom: 12px;
+}
+
+#mainWebsite .history-card p {
+    color: #354338;
+    margin: 10px 0;
+}
+
+#mainWebsite .history-status {
+    display: inline-block;
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: #e9eddf;
+    color: #183b2a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#mainWebsite .empty-history {
+    text-align: center;
+    padding: 30px;
+    color: #78875a;
+}
+
+
+/* =========================================
+   TREKSPHERE - PRODUCT IMAGE FIX
+========================================= */
+
+/* Product grid */
+#mainWebsite .gear-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Product cards */
+#mainWebsite .gear-product-card {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: 15px;
+    background: #ffffff;
+}
+
+/* All product images */
+#mainWebsite .gear-product-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    min-height: 230px;
+    max-height: 230px;
+    object-fit: cover;
+    object-position: center;
+    flex-shrink: 0;
+    border-radius: 0;
+}
+
+/* Product details */
+#mainWebsite .gear-product-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+    min-width: 0;
+}
+
+/* Keep product buttons aligned */
+#mainWebsite .gear-product-details .add-to-cart-btn {
+    margin-top: auto;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #mainWebsite .gear-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    #mainWebsite .gear-product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #mainWebsite .gear-product-card img {
+        height: 220px;
+        min-height: 220px;
+        max-height: 220px;
+    }
+}
+
+/* =====================================
+   TREKSPHERE - ATTRACTIVE ADD TO CART
+===================================== */
+
+#mainWebsite .add-to-cart-btn {
+    width: 100%;
+    padding: 13px 18px;
+    margin-top: 15px;
+
+    background: linear-gradient(135deg, #183b2a, #315c40);
+    color: #ffffff;
+
+    border: 2px solid #183b2a;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    box-shadow: 0 5px 12px rgba(24, 59, 42, 0.18);
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+#mainWebsite .add-to-cart-btn:hover {
+    background: linear-gradient(135deg, #c4a66b, #d8bd83);
+    color: #183b2a;
+
+    border-color: #c4a66b;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(24, 59, 42, 0.22);
+}
+
+/* Click Effect */
+#mainWebsite .add-to-cart-btn:active {
+    transform: scale(0.97);
+}
+
+/* Button Icon */
+#mainWebsite .add-to-cart-btn i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+#mainWebsite .add-to-cart-btn:hover i {
+    transform: translateX(3px);
+}
+
+
+/* ORDER HISTORY CARDS */
+
+#mainWebsite .gear-order-card {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    border: 1px solid #e4e9df;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+#mainWebsite .order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+#mainWebsite .order-status {
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#mainWebsite .order-status.placed {
+    background: #e5f2e8;
+    color: #24613a;
+}
+
+#mainWebsite .order-status.cancelled {
+    background: #ffe7e7;
+    color: #b52b2b;
+}
+
+/* CANCEL BUTTON */
+
+#mainWebsite .cancel-order-btn {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #fff1f0;
+    color: #c0392b;
+    border: 1px solid #e7aaa5;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#mainWebsite .cancel-order-btn:hover {
+    background: #c0392b;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(192, 57, 43, 0.2);
+}
+
+#mainWebsite .cancelled-message {
+    color: #b52b2b;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   TREKSPHERE ORDER TRACKING
+================================= */
+
+#mainWebsite .tracking-heading {
+    margin-top: 25px;
+    margin-bottom: 20px;
+    color: #183b2a;
+    font-size: 19px;
+}
+
+#mainWebsite .tracking-timeline {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 25px 0;
+    position: relative;
+}
+
+#mainWebsite .tracking-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+    gap: 9px;
+    color: #999;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#mainWebsite .tracking-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #e5e8e3;
+    color: #777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    border: 2px solid #d5dcd2;
+}
+
+#mainWebsite .tracking-step.completed {
+    color: #183b2a;
+}
+
+#mainWebsite .tracking-step.completed .tracking-dot {
+    background: #183b2a;
+    color: white;
+    border-color: #183b2a;
+}
+
+#mainWebsite .demo-status-btn {
+    padding: 12px 20px;
+    background: #183b2a;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 12px;
+}
+
+#mainWebsite .demo-status-btn:hover {
+    background: #c4a66b;
+    color: #183b2a;
+    transform: translateY(-2px);
+}
+
+#mainWebsite .delivered-message {
+    color: #24613a;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+@media (max-width: 550px) {
+    #mainWebsite .tracking-step {
+        font-size: 10px;
+    }
+
+    #mainWebsite .tracking-dot {
+        width: 27px;
+        height: 27px;
+        font-size: 11px;
+    }
+}
+
+/* CANCELLATION DETAILS */
+
+#mainWebsite .cancellation-details {
+    background: #fff8ed;
+    border: 1px solid #e8d5b5;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+#mainWebsite .cancellation-details p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 8px 0;
+    color: #354338;
+}
+
+#mainWebsite .cancellation-details strong {
+    color: #183b2a;
+}

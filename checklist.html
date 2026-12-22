@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adventure Checklist | TrekSphere</title>
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Checklist CSS -->
+    <link rel="stylesheet" href="css/checklist.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">TrekSphere</a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#treks">Explore Treks</a>
+            <a href="index.html#camping">Camping</a>
+            <a href="checklist.html" class="active">Adventure Checklist</a>
+            <a href="profile.html">My Profile</a>
+            <a href="index.html#reviews">Reviews</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+
+    <!-- ADVENTURE CHECKLIST PAGE -->
+    <main class="checklist-page">
+
+        <div class="checklist-wrapper">
+
+            <!-- PAGE HEADING -->
+            <div class="checklist-header">
+                <h1>Adventure Checklist</h1>
+
+                <p>
+                    Prepare for your next adventure with TrekSphere!
+                    Check off everything you need before heading outdoors.
+                </p>
+            </div>
+
+
+            <!-- CHECKLIST CARD -->
+            <div class="checklist-card">
+
+                <!-- PROGRESS -->
+                <div class="progress-heading">
+                    <span>Your Preparation Progress</span>
+                    <span id="progressText">0 / 25 completed (0%)</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+
+                <!-- CHECKLIST ITEMS -->
+                <div id="adventureChecklist">
+
+                    <!-- BACKPACK -->
+                    <div class="checklist-category">
+                        <h2>🎒 Backpack Essentials</h2>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item1">
+                            <span>Backpack</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item2">
+                            <span>Water Bottle</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item3">
+                            <span>Extra Clothes</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item4">
+                            <span>Raincoat or Waterproof Jacket</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item5">
+                            <span>Cap or Hat</span>
+                        </label>
+                    </div>
+
+
+                    <!-- SAFETY -->
+                    <div class="checklist-category">
+                        <h2>🩹 Safety Essentials</h2>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item6">
+                            <span>First Aid Kit</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item7">
+                            <span>Personal Medicines, if needed</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item8">
+                            <span>Emergency Contact Information</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item9">
+                            <span>Flashlight</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item10">
+                            <span>Power Bank</span>
+                        </label>
+                    </div>
+
+
+                    <!-- CLOTHING -->
+                    <div class="checklist-category">
+                        <h2>🥾 Clothing & Footwear</h2>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item11">
+                            <span>Comfortable Trekking Shoes</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item12">
+                            <span>Extra Socks</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item13">
+                            <span>Comfortable T-shirts</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item14">
+                            <span>Warm Jacket</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item15">
+                            <span>Gloves</span>
+                        </label>
+                    </div>
+
+
+                    <!-- FOOD -->
+                    <div class="checklist-category">
+                        <h2>🥪 Food & Hydration</h2>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item16">
+                            <span>Snacks</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item17">
+                            <span>Energy Bars</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item18">
+                            <span>Drinking Water</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item19">
+                            <span>Reusable Food Container</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item20">
+                            <span>Reusable Cup</span>
+                        </label>
+                    </div>
+
+
+                    <!-- PERSONAL ITEMS -->
+                    <div class="checklist-category">
+                        <h2>📱 Personal Essentials</h2>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item21">
+                            <span>Mobile Phone</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item22">
+                            <span>Wallet and ID Card</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item23">
+                            <span>Sunscreen</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item24">
+                            <span>Personal Toiletries</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" id="item25">
+                            <span>Sunglasses</span>
+                        </label>
+                    </div>
+
+                </div>
+
+
+                <!-- RESET BUTTON -->
+                <div class="checklist-buttons">
+                    <button type="button" id="resetChecklist">
+                        Reset Checklist
+                    </button>
+                </div>
+
+                <p id="checklistMessage"></p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 TrekSphere. Explore More. Worry Less.</p>
+    </footer>
+
+
+    <!-- CHECKLIST JAVASCRIPT -->
+    <script src="js/checklist.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gear Store | TrekSphere</title>
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Gear Store CSS -->
+    <link rel="stylesheet" href="css/gear-store.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="mainWebsite">
+
+        <!-- NAVBAR -->
+        <header class="gear-navbar">
+
+            <a href="index.html" class="gear-logo">
+                <i class="fa-solid fa-mountain-sun"></i>
+                TrekSphere
+            </a>
+
+            <nav class="gear-nav-links">
+                <a href="index.html">Home</a>
+                <a href="#products">Shop Gear</a>
+                <a href="#categories">Categories</a>
+                <a href="#cart">My Cart</a>
+                <a href="#orderHistory">Order History</a>
+            </nav>
+
+            <a href="#cart" class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount">0</span>
+            </a>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+        <section class="gear-hero">
+
+            <div class="gear-hero-content">
+
+                <span class="gear-tagline">
+                    EXPLORE MORE. CARRY BETTER.
+                </span>
+
+                <h1>
+                    Gear Up For Your
+                    Next Adventure
+                </h1>
+
+                <p>
+                    Discover essential trekking and camping equipment
+                    designed to make every adventure comfortable.
+                </p>
+
+                <a href="#products" class="gear-shop-btn">
+                    Explore Collection
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="gear-categories" id="categories">
+
+            <div class="gear-section-heading">
+                <span>EXPLORE OUR COLLECTION</span>
+                <h2>Shop By Category</h2>
+                <p>Everything you need for your outdoor journey.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card" data-category="Backpacks">
+                    <i class="fa-solid fa-backpack"></i>
+                    <h3>Backpacks</h3>
+                </button>
+
+                <button class="category-card" data-category="Footwear">
+                    <i class="fa-solid fa-shoe-prints"></i>
+                    <h3>Footwear</h3>
+                </button>
+
+                <button class="category-card" data-category="Camping">
+                    <i class="fa-solid fa-campground"></i>
+                    <h3>Camping</h3>
+                </button>
+
+                <button class="category-card" data-category="Accessories">
+                    <i class="fa-solid fa-compass"></i>
+                    <h3>Accessories</h3>
+                </button>
+
+                <button class="category-card" data-category="Clothing">
+                    <i class="fa-solid fa-shirt"></i>
+                    <h3>Clothing</h3>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS -->
+        <section class="gear-products" id="products">
+
+            <div class="gear-section-heading">
+                <span>MADE FOR THE OUTDOORS</span>
+                <h2>Adventure Essentials</h2>
+                <p>Find the right equipment for your next journey.</p>
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="gear-controls">
+
+                <input
+                    type="text"
+                    id="gearSearch"
+                    placeholder="Search trekking equipment..."
+                >
+
+                <select id="gearFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Backpacks">Backpacks</option>
+                    <option value="Footwear">Footwear</option>
+                    <option value="Camping">Camping</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Clothing">Clothing</option>
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT CARDS WILL APPEAR HERE -->
+            <div class="gear-product-grid" id="productGrid">
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOPPING CART -->
+        <section class="gear-cart-section" id="cart">
+
+            <div class="gear-section-heading">
+                <span>YOUR ADVENTURE PICKS</span>
+                <h2>My Shopping Cart</h2>
+            </div>
+
+            <div id="cartItems">
+
+                <p class="empty-cart">
+                    Your cart is empty. Start exploring our gear!
+                </p>
+
+            </div>
+
+            <div class="cart-summary">
+
+                <div class="delivery-info">
+
+    <h3>
+        <i class="fa-solid fa-truck-fast"></i>
+        Delivery Information
+    </h3>
+
+    <p>Orders below ₹1,500: ₹149 delivery</p>
+    <p>Orders from ₹1,500 to ₹2,999: ₹99 delivery</p>
+    <p>Orders of ₹3,000 or more: FREE delivery</p>
+
+</div>
+
+                <h3>Order Summary</h3>
+
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">₹0</span>
+                </div>
+
+                <div class="cart-summary-row">
+                    <span>Delivery</span>
+                    <span id="deliveryCharge">₹0</span>
+                </div>
+
+                <div class="cart-summary-row cart-total">
+                    <strong>Total</strong>
+                    <strong id="cartTotal">₹0</strong>
+                </div>
+
+                <button id="checkoutBtn" class="checkout-btn">
+                    Proceed to Checkout
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+
+        </section>
+
+        <!-- ORDER HISTORY -->
+<section class="gear-history-section" id="orderHistory">
+
+    <div class="gear-section-heading">
+        <span>YOUR PAST PURCHASES</span>
+        <h2>My Order History</h2>
+        <p>Keep track of all your previous gear orders.</p>
+    </div>
+
+    <div id="orderHistoryList">
+        <p class="empty-history">
+            You haven't placed any orders yet.
+        </p>
+    </div>
+
+</section>
+
+
+        <!-- FOOTER -->
+        <footer class="gear-footer">
+
+            <h2>
+                <i class="fa-solid fa-mountain-sun"></i>
+                TrekSphere
+            </h2>
+
+            <p>
+                Your adventure begins with the right gear.
+            </p>
+
+            <a href="index.html">Back to Home</a>
+
+            <p class="gear-copyright">
+                © 2026 TrekSphere. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- GEAR STORE JAVASCRIPT -->
+    <script src="js/gear-store.js"></script>
+
+</body>
+</html>

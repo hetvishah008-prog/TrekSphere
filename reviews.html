@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reviews | TrekSphere</title>
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Reviews Page CSS -->
+    <link rel="stylesheet" href="css/reviews.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <div class="logo">
+            <a href="index.html">TrekSphere</a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#treks">Explore Treks</a>
+            <a href="index.html#camping">Camping</a>
+            <a href="checklist.html">Adventure Checklist</a>
+            <a href="profile.html">My Profile</a>
+            <a href="reviews.html" class="active">Reviews</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </header>
+
+
+    <!-- REVIEWS PAGE -->
+    <main class="reviews-page">
+
+        <div class="reviews-wrapper">
+
+            <!-- PAGE HEADER -->
+            <section class="reviews-header">
+
+                <h1>Traveler Reviews</h1>
+
+                <p>
+                    Every adventure creates a story.
+                    Share your TrekSphere experience and inspire
+                    fellow explorers to discover something new.
+                </p>
+
+            </section>
+
+
+            <!-- REVIEW FORM -->
+            <section class="review-form-card">
+
+                <h2>✍️ Share Your Experience</h2>
+
+                <form id="reviewForm" class="review-form">
+
+                    <label for="reviewName">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="reviewName"
+                        placeholder="Enter your name"
+                        maxlength="50"
+                        required
+                    >
+
+                    <label for="reviewRating">Your Rating</label>
+
+                    <select id="reviewRating" required>
+                        <option value="">Select your rating</option>
+                        <option value="5">★★★★★ - Excellent</option>
+                        <option value="4">★★★★ - Very Good</option>
+                        <option value="3">★★★ - Good</option>
+                        <option value="2">★★ - Fair</option>
+                        <option value="1">★ - Needs Improvement</option>
+                    </select>
+
+                    <label for="reviewComment">Your Review</label>
+
+                    <textarea
+                        id="reviewComment"
+                        placeholder="Tell us about your adventure..."
+                        maxlength="1000"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Submit Review →
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- DISPLAY REVIEWS -->
+            <section class="reviews-display">
+
+                <h2>🌿 What Our Travelers Say</h2>
+
+                <div id="reviewsContainer">
+
+                    <p class="no-reviews">
+                        Loading reviews...
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 TrekSphere. Explore More. Worry Less.</p>
+    </footer>
+
+
+    <!-- REVIEWS JAVASCRIPT -->
+    <script src="js/reviews.js"></script>
+
+</body>
+
+</html>

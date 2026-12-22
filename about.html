@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | TrekSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .about-page {
+            min-height: 100vh;
+            padding: 60px 8%;
+            background: linear-gradient(rgba(10,35,24,.75), rgba(10,35,24,.85)),
+            url("https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1800&q=85") center/cover fixed;
+            color: white;
+        }
+
+        .about-hero {
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .about-hero h1 {
+            font-size: 48px;
+            color: #e4c98c;
+            margin-bottom: 15px;
+        }
+
+        .about-hero p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .about-card {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 35px;
+            background: rgba(245,243,233,.95);
+            color: #354338;
+            border-radius: 18px;
+            line-height: 1.8;
+            box-shadow: 0 10px 30px rgba(0,0,0,.25);
+        }
+
+        .about-card h2 {
+            color: #183b2a;
+            margin-bottom: 15px;
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .value-card {
+            background: rgba(245,243,233,.95);
+            color: #183b2a;
+            padding: 25px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .value-card span {
+            font-size: 35px;
+        }
+
+        .about-back {
+            display: inline-block;
+            color: #e4c98c;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+
+        @media(max-width:600px) {
+            .about-hero h1 { font-size: 34px; }
+            .about-card { padding: 22px; }
+        }
+
+
+/* =================================
+   TREKSPHERE ABOUT PAGE BACKGROUND
+================================= */
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    background: #10271d;
+}
+
+.about-page {
+    min-height: 100vh !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(8, 24, 17, 0.48),
+            rgba(12, 35, 24, 0.68),
+            rgba(8, 24, 17, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=90")
+        center center / cover no-repeat fixed !important;
+
+    padding: 45px 8% 70px !important;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    color: #f1d69b;
+    text-shadow: 0 5px 20px rgba(0,0,0,.6);
+    letter-spacing: 2px;
+}
+
+.about-hero p {
+    color: #fff;
+    text-shadow: 0 2px 10px #000;
+    font-size: 19px;
+}
+
+/* GLASS EFFECT CARDS */
+
+.about-card,
+.value-card {
+    background: rgba(245, 243, 233, 0.91) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 22px !important;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
+
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.about-card:hover,
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0,0,0,.4);
+}
+
+.about-card {
+    padding: 40px !important;
+}
+
+.value-card {
+    padding: 30px !important;
+}
+
+/* GOLDEN HEADINGS */
+
+.about-card h2,
+.value-card h3 {
+    color: #183b2a !important;
+}
+
+.about-back {
+    color: #f1d69b !important;
+    font-weight: bold;
+    text-shadow: 0 2px 8px #000;
+}
+
+@media(max-width: 600px) {
+    .about-page {
+        background-attachment: scroll !important;
+        padding: 25px 5% 45px !important;
+    }
+
+    .about-card {
+        padding: 25px !important;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<main class="about-page">
+
+    <a href="index.html" class="about-back">← Back to Home</a>
+
+    <section class="about-hero">
+        <h1>About TrekSphere</h1>
+        <p>
+            Discover the beauty of nature, explore breathtaking destinations,
+            and create unforgettable memories with every adventure.
+        </p>
+    </section>
+
+    <section class="about-card">
+        <h2>Who We Are</h2>
+        <p>
+            TrekSphere is a trekking and camping platform designed for
+            adventure lovers. We bring exciting outdoor experiences together
+            in one place, helping explorers discover destinations and plan
+            their next journey.
+        </p>
+    </section>
+
+    <section class="about-card">
+        <h2>Our Mission</h2>
+        <p>
+            Our mission is to make outdoor adventures easier to discover
+            and plan. We want to encourage people to explore nature,
+            experience new places, and enjoy meaningful adventures.
+        </p>
+    </section>
+
+    <h2 style="text-align:center;color:#e4c98c;">
+        What Makes Us Special?
+    </h2>
+
+    <section class="about-values">
+
+        <div class="value-card">
+            <span>🏔️</span>
+            <h3>Explore</h3>
+            <p>Discover beautiful trekking destinations.</p>
+        </div>
+
+        <div class="value-card">
+            <span>🏕️</span>
+            <h3>Experience</h3>
+            <p>Enjoy memorable camping adventures.</p>
+        </div>
+
+        <div class="value-card">
+            <span>🌿</span>
+            <h3>Connect</h3>
+            <p>Build unforgettable memories with nature.</p>
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
